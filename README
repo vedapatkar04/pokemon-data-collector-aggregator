@@ -1,0 +1,7 @@
+requests => Used to call the pokemon API.
+
+json => To work with API response (Python handles this automatically via requests).
+
+sqlite3 => Built-in database in Python. No installation needed.
+
+datetime => To store timestamp.
